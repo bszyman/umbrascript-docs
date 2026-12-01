@@ -2,7 +2,7 @@
 
 ## Requirements
 
-UmbraScript 1.0 is designed for Umbraco CMS 17 and later.
+UmbraScript 1.0 is designed for Umbraco CMS 17 LTS. Compatibility with STS releases is not guaranteed.
 
 ## Language scope
 
